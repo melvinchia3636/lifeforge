@@ -16,7 +16,10 @@ allowBuilds:
   es5-ext: true
   esbuild: true
   fsevents: true
+  gl: false
   sharp: true
+  skia-canvas: true
+  youtube-dl-exec: true
   zipfile: true
 
 minimumReleaseAgeExclude:
